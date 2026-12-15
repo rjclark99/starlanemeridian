@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-07-21T20:36:49.945949+00:00",
+  "checkedAt": "2026-12-15T03:44:40.111895+00:00",
   "reviewRequired": true,
   "warning": "Do not promote these candidates until package identity, compatibility, SHA-256, and signer certificate are independently verified.",
   "kodi": {
@@ -17,13 +17,18 @@
     }
   },
   "protonVpn": {
-    "version": "5.19.43.0",
-    "releaseUrl": "https://github.com/ProtonVPN/android-app/releases/tag/5.19.43.0",
+    "version": "5.22.3.0",
+    "releaseUrl": "https://github.com/ProtonVPN/android-app/releases/tag/5.22.3.0",
     "apkAssets": [
       {
-        "name": "ProtonVPN-5.19.43.0.605194300.-production-vanilla-direct-release.apk",
-        "url": "https://github.com/ProtonVPN/android-app/releases/download/5.19.43.0/ProtonVPN-5.19.43.0.605194300.-production-vanilla-direct-release.apk",
-        "sha256": "sha256:e5a0b80a6cfcdb86789de95b3f325fa0352c0b44249fc8222eddb854f511e8f0"
+        "name": "ProtonVPN-5.22.3.0.605220300.-production-vanilla-direct-release.apk",
+        "url": "https://github.com/ProtonVPN/android-app/releases/download/5.22.3.0/ProtonVPN-5.22.3.0.605220300.-production-vanilla-direct-release.apk",
+        "sha256": "sha256:5b33cf9b0a68769980f65527d4bdbeb5edb2d6c74511ddf81411ef327dbcb46c"
+      },
+      {
+        "name": "ProtonVPN-5.22.3.0.605220300.-production-vanilla-openSource-release-fdroid.apk",
+        "url": "https://github.com/ProtonVPN/android-app/releases/download/5.22.3.0/ProtonVPN-5.22.3.0.605220300.-production-vanilla-openSource-release-fdroid.apk",
+        "sha256": "sha256:a5f61fdb1152f4faf9a83c40c7cd6b0235d31a274b87c6a1c633d52c6dca1c83"
       }
     ]
   }
